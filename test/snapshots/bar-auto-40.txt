@@ -1,0 +1,11 @@
+Cats seen, by street
+
+Harbor St  ██████████████████████████ 41
+
+Fish Lane  ████████████████████████▏ 38
+
+Bakery Row ██████████▊ 17
+
+School Rd  █████▊ 9
+
+Dog St · · ▋ 1

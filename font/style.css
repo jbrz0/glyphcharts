@@ -1,0 +1,35 @@
+/* Colors for toHtml and the React component. Set the variables to change them. */
+.glyphchart {
+  --g0: color-mix(in oklab, currentColor 22%, transparent);
+  --g1: color-mix(in oklab, currentColor 42%, transparent);
+  --g2: color-mix(in oklab, currentColor 64%, transparent);
+  --g3: color-mix(in oklab, currentColor 86%, transparent);
+  --g4: currentColor;
+  --lit: #0a7cff;
+  /* Exactly two cell widths, so blocks meet */
+  line-height: 1.2;
+  letter-spacing: 0;
+  font-variant-ligatures: none;
+  white-space: pre;
+}
+.glyphchart .g0 {
+  color: var(--g0);
+}
+.glyphchart .g1 {
+  color: var(--g1);
+}
+.glyphchart .g2 {
+  color: var(--g2);
+}
+.glyphchart .g3 {
+  color: var(--g3);
+}
+.glyphchart .g4 {
+  color: var(--g4);
+}
+.glyphchart .r-title {
+  font-weight: 700;
+}
+.glyphchart .r-highlight {
+  color: var(--lit);
+}

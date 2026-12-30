@@ -1,0 +1,12 @@
+The island by use
+
+# # # # o o + : . .   # Rice 31%
+# # # o o o + : . .
+# # # o o o + : . .   o Trees 24%
+# # # o o o + : . .
+# # # o o o + : . .   + Beach 14%
+# # # o o + + : . .
+# # # o o + + : . .   : Houses 9%
+# # # o o + + : . .
+# # # o o + + . . .   . Goats 22%
+# # # o o + : . . .

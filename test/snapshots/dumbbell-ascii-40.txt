@@ -1,0 +1,12 @@
+One fish, measured and told
+
+         x measured   @ told
+
+Captain      x=============@         :
+
+Baker            x@        :         :
+
+Mayor     x===========================@
+
+         --------+---------+---------+--
+                 20        40        60

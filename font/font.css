@@ -1,0 +1,17 @@
+/* Glyphcharts Mono: 21 KB for both weights, cut down from JetBrains Mono (OFL).
+   Lines, blocks and dots are redrawn to meet at the edges of the cell. */
+@font-face {
+  font-family: "Glyphcharts Mono";
+  font-weight: 400;
+  font-display: swap;
+  src: url("./glyphcharts-mono-400.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Glyphcharts Mono";
+  font-weight: 700;
+  font-display: swap;
+  src: url("./glyphcharts-mono-700.woff2") format("woff2");
+}
+.glyphchart {
+  font-family: "Glyphcharts Mono", ui-monospace, Menlo, Consolas, monospace;
+}

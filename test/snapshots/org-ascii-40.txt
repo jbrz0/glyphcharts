@@ -1,0 +1,10 @@
+Who runs it
+
+The mayor
+|- Harbor  4 people
+|  |- Boats
+|  `- Ropes
+|- Market  2 people
+|  |- Stalls
+|  `- Lights
+`- Cats  0 people

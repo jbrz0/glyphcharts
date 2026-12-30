@@ -1,0 +1,81 @@
+{
+  "name": "glyphcharts",
+  "version": "0.1.0",
+  "description": "Charts drawn in text, for the browser and the terminal. 40 kinds, no dependencies.",
+  "keywords": [
+    "ascii",
+    "charts",
+    "terminal",
+    "cli",
+    "braille",
+    "unicode",
+    "text",
+    "dataviz",
+    "react",
+    "sparkline"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jbrz0/glyphcharts.git"
+  },
+  "homepage": "https://github.com/jbrz0/glyphcharts#readme",
+  "bugs": "https://github.com/jbrz0/glyphcharts/issues",
+  "engines": {
+    "node": ">=20"
+  },
+  "sideEffects": [
+    "*.css"
+  ],
+  "bin": {
+    "glyphcharts": "dist/cli/main.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./react": {
+      "types": "./dist/react.d.ts",
+      "default": "./dist/react.js"
+    },
+    "./style.css": "./font/style.css",
+    "./font.css": "./font/font.css",
+    "./font/*": "./font/*",
+    "./package.json": "./package.json"
+  },
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "font/*.woff2",
+    "font/*.css",
+    "font/OFL.txt"
+  ],
+  "scripts": {
+    "build": "rm -rf dist && tsc -p tsconfig.build.json && chmod +x dist/cli/main.js",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run build && node --test \"test/*.test.mjs\"",
+    "gallery": "node dist/cli/main.js --all",
+    "readme": "node scripts/readme.mjs",
+    "prepublishOnly": "npm test"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "esbuild": "^0.28.2",
+    "prettier": "^3.10.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^7.1.2"
+  }
+}
